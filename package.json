@@ -1,0 +1,21 @@
+{
+  "name": "app-summariser",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "keywords": [],
+  "author": "Josephine Siefke",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/groq": "^0.2.3",
+    "dotenv": "^17.2.2",
+    "electron": "^38.1.0",
+    "langchain": "^0.3.33"
+  },
+  "devDependencies": {
+    "electron-reload": "^2.0.0-alpha.1"
+  }
+}
